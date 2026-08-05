@@ -1,0 +1,17 @@
+GITHUB REDIS PROJECT - QUICK START FOR WINDOWS
+
+1. Install and open Docker Desktop.
+2. Extract this ZIP folder.
+3. Open the extracted GitHub_Redis_Project folder.
+4. Double-click setup_and_run.bat.
+5. In the Python menu, choose option 1 to import the dataset.
+6. Press Enter for the quick 10,000-record import.
+7. Test the search, reports, and CRUD menu options.
+
+On later runs, double-click run_app.bat after Docker Desktop is open.
+
+If setup_and_run.bat does not work, open PowerShell in this folder and run:
+
+py -m pip install -r requirements.txt
+docker run -d --name github-redis -p 6379:6379 redis
+py GitHub_Redis_Project.py
